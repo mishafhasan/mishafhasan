@@ -94,6 +94,8 @@ I enjoy building reliable systems that bring together thoughtful interfaces, sca
 ## Development activity
 
 <div align="center">
+  <a href="https://github.com/mishafhasan?tab=overview"><img src="./assets/daily-activity.svg" alt="Animated daily development activity banner" width="100%" /></a>
+  <br/><br/>
   <a href="https://github.com/mishafhasan">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=mishafhasan&amp;bg_color=161e17&amp;color=d5e3c3&amp;line=a4c477&amp;point=e2efc7&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph for Mishaf Hasan" width="100%" />
   </a>
