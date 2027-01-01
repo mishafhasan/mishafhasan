@@ -1,97 +1,113 @@
-<!-- GitHub profile README for @mishafhasan -->
+<!--
+  @mishafhasan — profile README
+  Keep the legacy Komarev key "mind-flayers": it holds the pre-rename view history.
+  Use "mishafhasan" for all GitHub links and activity widgets.
+-->
+<div align="center">
+  <img src="./assets/profile-banner.svg" alt="Mishaf Hasan — software engineering, full-stack development and AI engineering" width="100%" />
+
+  <h1>Mishaf Hasan</h1>
+  <p><strong>Junior Software Engineer · Full-Stack Developer · AI Engineering</strong></p>
+  <p>From idea to interface, API to infrastructure — building software that solves real problems.</p>
+
+  <a href="https://www.linkedin.com/in/mishafhasan/"><img src="https://img.shields.io/badge/LinkedIn-35452B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mishaf1106@gmail.com"><img src="https://img.shields.io/badge/Email-35452B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/mishafhasan?tab=repositories"><img src="https://img.shields.io/badge/Repositories-35452B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=mind-flayers&amp;label=Profile%20Views&amp;color=0e75b6&amp;style=flat-square" alt="Profile views (including history from the previous GitHub username)" />
+</div>
+
+## About me
+
+I'm a final-year **Computer Science & Technology undergraduate at Uva Wellassa University of Sri Lanka**, with six months of AI/ML software engineering internship experience and hands-on full-stack and mobile development experience.
+
+I enjoy building reliable systems that bring together thoughtful interfaces, scalable APIs, automation, and practical AI.
+
+| Focus | What I work with |
+| :--- | :--- |
+| **Full-stack engineering** | Web and mobile applications, REST APIs, relational databases |
+| **Applied AI** | LLM integration, retrieval-augmented generation, model serving, AI agents |
+| **Software delivery** | Containerized services, cloud deployment, CI/CD, testing |
+
+## Technical toolkit
+
 <div align="center">
 
-<img src="./github-header-image.png" alt="Mishaf Hasan — developer profile banner" width="100%" />
+<p><strong>Languages</strong></p>
+<img src="https://skillicons.dev/icons?i=ts,js,python,java,dart&theme=dark" alt="TypeScript, JavaScript, Python, Java, Dart" />
+<p>SQL</p>
 
-# Hi, I'm Mishaf Hasan 👋
+<p><strong>Frontend &amp; mobile</strong></p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind&theme=dark" alt="React, Next.js, Flutter, Tailwind CSS" />
+<p>React Native · Zustand</p>
 
-**Computer Science & Technology Undergraduate · Software Developer · Curious Builder**
+<p><strong>Backend &amp; data</strong></p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,postgres,sqlite,firebase,supabase&theme=dark&perline=4" alt="Node.js, Express, Spring Boot, FastAPI, PostgreSQL, SQLite, Firebase, Supabase" />
 
-Building thoughtful software, exploring AI, and turning ideas into useful products.
+<p><strong>Cloud &amp; developer tools</strong></p>
+<img src="https://skillicons.dev/icons?i=docker,cloudflare,linux,git,github,githubactions&theme=dark" alt="Docker, Cloudflare, Linux, Git, GitHub, GitHub Actions" />
+<p>Oracle Cloud Infrastructure · CI/CD · Integration testing</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mishafhasan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mishaf-hasan-3234a7202/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mishaf1106@gmail.com)
+<p><strong>AI engineering</strong></p>
 
-![Profile views](https://komarev.com/ghpvc/?username=mishafhasan&label=Profile%20views&color=2563eb&style=flat)
+<code>RAG</code> · <code>LangChain</code> · <code>vLLM</code> · <code>Ollama</code> · <code>MCP</code>
 
 </div>
 
----
+## Featured work
 
-### 👨‍💻 A little about me
-
-I'm a **Computer Science & Technology undergraduate at Uva Wellassa University of Sri Lanka**, interested in creating practical, well-designed applications.
-
-- 🔭 Building projects across **web, mobile, and backend development**.
-- 🌱 Learning more about **AI, emerging technologies, and software engineering**.
-- 🤝 Open to collaborating on meaningful open-source and student projects.
-- 📍 Based in **Sri Lanka**.
-- 💬 Always happy to talk about software, product ideas, and problem-solving.
-
-### 🧰 Tech stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/mishafhasan/liza-virtual-companion">Liza — Virtual Companion</a></h3>
+      <p>A multimodal AI companion for conversation, language learning and interview preparation.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Gemini</code> <code>HeyGen</code></p>
+      <a href="https://liza-virtual-companion.vercel.app">Live demo</a> · <a href="https://github.com/mishafhasan/liza-virtual-companion">Source code →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/mishafhasan/face-recognition-attendance-system">Face Recognition Attendance</a></h3>
+      <p>A lightweight attendance system with a custom-trained LightFaceNet model, API and web interface.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code></p>
+      <a href="https://github.com/mishafhasan/face-recognition-attendance-system">Source code →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚚 <a href="https://github.com/mishafhasan/RouteLead">RouteLead</a></h3>
+      <p>A mobile-first logistics bidding platform connecting return-trip drivers with parcel senders.</p>
+      <p><code>React Native</code> <code>Spring Boot</code></p>
+      <a href="https://github.com/mishafhasan/RouteLead">Project fork →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/mishafhasan/epic-reads">Epic Reads</a></h3>
+      <p>An online bookstore with user authentication, book discovery, order management and administration.</p>
+      <p><code>Java</code> <code>JSP</code> <code>MySQL</code></p>
+      <a href="https://github.com/mishafhasan/epic-reads">Source code →</a>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=c,java,js,ts,python,php,kotlin&theme=dark" alt="C, Java, JavaScript, TypeScript, Python, PHP, Kotlin" />
-
-**Frontend & mobile**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,androidstudio&theme=dark" alt="HTML, CSS, React, Next.js, Tailwind CSS, Android Studio" />
-
-**Backend, databases & tools**
-
-<img src="https://skillicons.dev/icons?i=nodejs,spring,fastapi,mysql,mongodb,git,github,linux&theme=dark" alt="Node.js, Spring, FastAPI, MySQL, MongoDB, Git, GitHub, Linux" />
-
+  <a href="https://github.com/mishafhasan?tab=repositories"><strong>Explore all repositories →</strong></a>
 </div>
 
-> These are technologies I've explored or used across my projects, not a claim of expertise in every tool.
-
-### ✨ Selected projects
-
-| Project | What it does | Technologies |
-| :--- | :--- | :--- |
-| 🎬 **[Flow](https://github.com/mishafhasan/Flow)** | Android client for YouTube and YouTube Music, with local recommendations. | Kotlin · Jetpack Compose |
-| 🚚 **[RouteLead](https://github.com/mishafhasan/RouteLead)** | Mobile-first logistics bidding platform connecting return-trip drivers with parcel senders. | React Native · Spring Boot |
-| 🧠 **[Face Recognition Attendance System](https://github.com/mishafhasan/face-recognition-attendance-system)** | Attendance system using a custom-trained LightFaceNet model and a web interface. | FastAPI · Next.js · ML |
-| 📚 **[Epic Reads](https://github.com/mishafhasan/epic-reads)** | Online bookstore with authentication, book search, orders, and administration. | Java · JSP · MySQL |
+## Development activity
 
 <div align="center">
-
-**[Explore all repositories →](https://github.com/mishafhasan?tab=repositories)**
-
+  <a href="https://github.com/mishafhasan">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mishafhasan&amp;bg_color=161e17&amp;color=d5e3c3&amp;line=a4c477&amp;point=e2efc7&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph for Mishaf Hasan" width="100%" />
+  </a>
+  <p><a href="https://github.com/mishafhasan?tab=overview">View my GitHub contributions and activity →</a></p>
 </div>
 
-### 📈 GitHub activity
+## Let's connect
+
+Interested in software engineering opportunities, collaboration, and building meaningful products.
 
 <div align="center">
 
-<!-- The activity graph uses your current GitHub username.
-     If this third-party service is unavailable, remove this image temporarily. -->
-<a href="https://github.com/mishafhasan">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mishafhasan&theme=github-compact&hide_border=true&area=true" alt="Mishaf Hasan's GitHub contribution activity graph" width="100%" />
-</a>
+[LinkedIn](https://www.linkedin.com/in/mishafhasan/) · [Email](mailto:mishaf1106@gmail.com) · [X](https://twitter.com/mishafhasan) · [Instagram](https://www.instagram.com/mishafhasan/)
 
-</div>
-
-<details>
-<summary><strong>More ways to connect</strong></summary>
-<br/>
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/mishaf-hasan-3234a7202/)
-- 🐦 [X / Twitter](https://twitter.com/mishafhasan)
-- 📸 [Instagram](https://www.instagram.com/mishafhasan/)
-- 🌐 [Facebook](https://www.facebook.com/mmmishaf.hasan.3)
-- ✉️ [mishaf1106@gmail.com](mailto:mishaf1106@gmail.com)
-
-</details>
-
----
-
-<div align="center">
-
-*Stay curious. Build with purpose. Keep learning.*
+**Stay curious. Build with purpose.**
 
 </div>
