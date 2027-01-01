@@ -1,34 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="262" viewBox="0 0 1100 262" role="img" aria-labelledby="title desc">
-<title id="title">Daily contribution pulse</title>
-<desc id="desc">Contribution data will appear after the first successful daily refresh.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="182" viewBox="0 0 1100 182" role="img" aria-labelledby="title desc">
+<title id="title">Daily development activity</title>
+<desc id="desc">Animated decorative circuit pulse above the live GitHub contribution graph.</desc>
 <defs>
- <linearGradient id="panel" x1="0" x2="1"><stop stop-color="#111715"/><stop offset="1" stop-color="#273424"/></linearGradient>
- <linearGradient id="sweep"><stop stop-color="#d8f9ad" stop-opacity="0"/><stop offset=".5" stop-color="#d8f9ad" stop-opacity=".42"/><stop offset="1" stop-color="#d8f9ad" stop-opacity="0"/></linearGradient>
- <clipPath id="chart"><rect x="40" y="150" width="1018" height="57" rx="3"/></clipPath>
- <style>
- .signal{animation:pulse 2.6s ease-in-out infinite}
- .scan{animation:scan 6.5s ease-in-out infinite}
- @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
- @keyframes scan{0%{transform:translateX(0);opacity:0}15%,80%{opacity:1}100%{transform:translateX(1040px);opacity:0}}
- @media(prefers-reduced-motion:reduce){.signal,.scan{animation:none}.scan{display:none}}
- </style>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111715"/><stop offset="1" stop-color="#2c3925"/></linearGradient>
+  <linearGradient id="trace" x1="0" x2="1"><stop stop-color="#566b43" stop-opacity=".35"/><stop offset=".72" stop-color="#b5d888"/><stop offset="1" stop-color="#e6f6c7"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c5e29d" stroke-opacity=".06"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#c7f09c" stop-opacity=".7"/><stop offset="1" stop-color="#c7f09c" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect width="1100" height="182" rx="16"/></clipPath>
+  <style>
+    .signal{animation:breathe 2.6s ease-in-out infinite}
+    .runner{animation:flow 4.5s linear infinite;stroke-dasharray:52 650;stroke-dashoffset:0}
+    .ring{animation:ping 2.6s ease-out infinite;transform-origin:47px 42px}
+    @keyframes breathe{0%,100%{opacity:.4}50%{opacity:1}}
+    @keyframes flow{to{stroke-dashoffset:-702}}
+    @keyframes ping{0%{transform:scale(.6);opacity:.8}100%{transform:scale(2.6);opacity:0}}
+    @media(prefers-reduced-motion:reduce){.signal,.runner,.ring{animation:none}.runner,.ring{display:none}}
+  </style>
 </defs>
-<rect width="1100" height="262" rx="16" fill="url(#panel)"/>
-<rect x=".5" y=".5" width="1099" height="261" rx="15.5" fill="none" stroke="#b9d18a" stroke-opacity=".3"/>
-<g font-family="Arial,Helvetica,sans-serif">
- <circle class="signal" cx="46" cy="35" r="10" fill="#c6eb8f" opacity=".22"/><circle cx="46" cy="35" r="4" fill="#c6eb8f"/>
- <text x="65" y="41" font-size="21" font-weight="700" fill="#f4f7ed">Daily activity pulse</text>
- <text x="1058" y="40" font-size="15" fill="#a9b49d" text-anchor="end">Awaiting first refresh</text>
- <text x="40" y="80" font-size="13" fill="#b9d18a" letter-spacing="2">TODAY</text>
- <text x="40" y="126" font-size="42" font-weight="700" fill="#f4f7ed">—</text>
- <text x="393" y="80" font-size="13" fill="#b9d18a" letter-spacing="2">LAST 7 DAYS</text>
- <text x="393" y="126" font-size="42" font-weight="700" fill="#f4f7ed">—</text>
- <text x="746" y="80" font-size="13" fill="#b9d18a" letter-spacing="2">LAST 28 DAYS</text>
- <text x="746" y="126" font-size="42" font-weight="700" fill="#f4f7ed">—</text>
- <path d="M40 204H1058" stroke="#758565" stroke-opacity=".45"/>
- <g><title>Not yet loaded</title><rect x="40.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="76.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="113.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="149.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="186.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="222.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="259.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="295.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="332.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="368.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="405.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="441.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="478.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="514.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="551.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="587.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="624.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="660.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="697.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="733.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="770.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="806.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="843.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="879.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="916.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="952.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="989.0" y="199" width="25" height="5" rx="3" fill="#394637" opacity="0.75"/></g><g><title>Not yet loaded</title><rect x="1025.5" y="199" width="25" height="5" rx="3" fill="#394637" opacity="1"/></g>
- <g clip-path="url(#chart)"><rect class="scan" x="-75" y="150" width="110" height="57" fill="url(#sweep)"/></g>
- <text x="40" y="238" font-size="15" fill="#a9b49d">Contribution history · waiting for first automated refresh</text>
- <text x="1058" y="238" font-size="15" fill="#a9b49d" text-anchor="end">GitHub contribution calendar</text>
+<g clip-path="url(#clip)">
+  <rect width="1100" height="182" fill="url(#bg)"/>
+  <rect width="1100" height="182" fill="url(#grid)"/>
+  <circle cx="925" cy="82" r="220" fill="url(#glow)" opacity=".15"/>
+  <circle class="ring" cx="47" cy="42" r="12" stroke="#c4e39b" fill="none"/>
+  <circle class="signal" cx="47" cy="42" r="12" fill="#c4e39b" opacity=".2"/>
+  <circle cx="47" cy="42" r="5" fill="#c4e39b"/>
+  <text x="68" y="47" fill="#b9d18a" font-size="15" font-family="monospace" letter-spacing="3">BUILD LOG</text>
+  <text x="40" y="106" fill="#f4f7ed" font-size="42" font-family="Arial,Helvetica,sans-serif" font-weight="700">Daily activity</text>
+  <text x="42" y="141" fill="#c2cdb7" font-size="19" font-family="Arial,Helvetica,sans-serif">Explore my latest GitHub contributions below.</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M570 45H651L676 21H812M570 139H681L710 165H824M792 91H848L881 42H1014L1046 72H1080" stroke="#8daa6a" stroke-width="1" stroke-opacity=".28" />
+    <path d="M570 92H659L680 70H717L741 119L775 34L804 110L830 92H1080" stroke="url(#trace)" stroke-width="2.2"/>
+    <path class="runner" d="M570 92H659L680 70H717L741 119L775 34L804 110L830 92H1080" stroke="#e8ffc4" stroke-width="3.5"/>
+  </g>
+  <g fill="#c2e29d">
+    <circle cx="570" cy="92" r="3"/><circle cx="1080" cy="92" r="3"/><circle cx="812" cy="21" r="3" opacity=".6"/><circle cx="824" cy="165" r="3" opacity=".6"/>
+    <circle class="signal" cx="775" cy="34" r="14" fill="url(#glow)"/><circle cx="775" cy="34" r="3.5"/>
+  </g>
+  <rect x=".5" y=".5" width="1099" height="181" rx="15.5" fill="none" stroke="#b9d18a" stroke-opacity=".3"/>
 </g>
 </svg>
