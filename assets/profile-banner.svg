@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title description">
+  <title id="title">Mishaf Hasan — Software Engineer</title>
+  <desc id="description">Premium dark olive banner with an abstract orbital network. Full-stack development and AI engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#111715"/>
+      <stop offset="1" stop-color="#263322"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#a8bd77" stop-opacity=".2"/><stop offset="1" stop-color="#a8bd77" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#586b42" stop-opacity=".2"/><stop offset="1" stop-color="#b9d18a" stop-opacity=".95"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b9d18a" stroke-opacity=".055"/></pattern>
+    <clipPath id="clip"><rect width="1100" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1100" height="300" fill="url(#bg)"/>
+    <rect width="1100" height="300" fill="url(#grid)"/>
+    <circle cx="890" cy="150" r="250" fill="url(#glow)"/>
+    <g transform="translate(865 150)" fill="none" stroke="url(#line)">
+      <ellipse rx="86" ry="30" transform="rotate(-55)" stroke-width="1.6" opacity="0.78"/>
+      <ellipse rx="95" ry="34.5" transform="rotate(-35)" stroke-width="0.8" opacity="0.74"/>
+      <ellipse rx="104" ry="39" transform="rotate(-15)" stroke-width="0.8" opacity="0.7000000000000001"/>
+      <ellipse rx="113" ry="43.5" transform="rotate(5)" stroke-width="1.6" opacity="0.66"/>
+      <ellipse rx="122" ry="48" transform="rotate(25)" stroke-width="0.8" opacity="0.62"/>
+      <ellipse rx="131" ry="52.5" transform="rotate(45)" stroke-width="0.8" opacity="0.5800000000000001"/>
+      <ellipse rx="140" ry="57" transform="rotate(65)" stroke-width="1.6" opacity="0.54"/>
+      <ellipse rx="149" ry="61.5" transform="rotate(85)" stroke-width="0.8" opacity="0.5"/>
+      <ellipse rx="158" ry="66" transform="rotate(105)" stroke-width="0.8" opacity="0.46"/>
+      <circle r="112" stroke-dasharray="2 10" opacity=".7"/>
+      <circle r="70" stroke-dasharray="1 12" opacity=".6"/>
+    </g>
+    <g fill="#d7ecae"><circle cx="865" cy="150" r="5"/><circle cx="959" cy="96" r="4"/><circle cx="784" cy="213" r="3"/><circle cx="923" cy="243" r="2.5"/></g>
+    <path d="M61 44H110" stroke="#b9d18a" stroke-width="3" stroke-linecap="round"/>
+    <text x="61" y="82" fill="#b9d18a" font-family="monospace" font-size="17" letter-spacing="4">SOFTWARE ENGINEERING</text>
+    <text x="56" y="153" fill="#f4f7ed" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">Mishaf Hasan</text>
+    <text x="61" y="196" fill="#d1d9c5" font-family="Arial, Helvetica, sans-serif" font-size="24">Full-stack development  /  AI engineering</text>
+    <path d="M61 231H655" stroke="#b9d18a" stroke-opacity=".25"/>
+    <text x="61" y="261" fill="#a9b49d" font-family="monospace" font-size="15" letter-spacing="2">BUILDING SOFTWARE WITH PURPOSE.</text>
+    <rect x=".5" y=".5" width="1099" height="299" rx="15.5" fill="none" stroke="#a8bd77" stroke-opacity=".32"/>
+  </g>
+</svg>
